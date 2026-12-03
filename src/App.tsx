@@ -1616,9 +1616,9 @@ function App() {
       return;
     }
 
-    if (file.size > 5_500_000) {
+    if (file.size > 15_000_000) {
       setPhotoPreview("");
-      setPhotoError("Bild ist zu gross. Bitte unter 5 MB bleiben.");
+      setPhotoError("Bild ist zu gross. Bitte ein Bild mit maximal 15 MB auswählen.");
       setPhotoState("error");
       return;
     }
